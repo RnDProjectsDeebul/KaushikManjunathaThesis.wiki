@@ -2,6 +2,7 @@
 * Survey on the different Uncertainty Estimation methodologies for Surface Normal Estimation
 * Comparing the benchmark loss function (von MisesFisher distribution) with the wrapped nrml and wrapped cauchy loss functions
 
+
 ***
 ## Sprint Goals
 ### September 15th 2023
@@ -17,6 +18,7 @@
 - [ ] 5. Run the toy dataset on collab and test the Deebuls loss function.
 https://www.aicrowd.com/showcase/getting-started-notebook-orientme-challange#make-predictions-on-the-test-set
 - [ ] 6. add neptune logging
+ Plot wrapped cauchy and wrapped nrml functions in python and compare with the VMF.
 
 
 To Do
