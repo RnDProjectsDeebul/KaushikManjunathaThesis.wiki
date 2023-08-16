@@ -1,6 +1,6 @@
 # Research Goals
 * Survey on the different Uncertainty Estimation methodologies for Surface Normal Estimation
-* Comparing the benchmark loss function (von MisesFisher distribution) with the cauchy loss functions
+* Comparing the benchmark loss function (von MisesFisher distribution) with the wrapped nrml and wrapped cauchy loss functions
 
 ***
 ## Sprint Goals
