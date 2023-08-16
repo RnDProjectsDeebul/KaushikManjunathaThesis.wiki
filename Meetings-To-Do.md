@@ -1,5 +1,5 @@
 ### August 10th
-- [ ] Search papers related to Surface normal + Uncertainity
+- [x] Search papers related to Surface normal + Uncertainity
 * Which datasets are used? => Value
 * Which loss function is used?
 * Metrics of Evaluation.
@@ -7,10 +7,10 @@
 * Are they surface estimation?
 * Uncertainity?
 * Has it improved?
-- [ ]  Add any plotly library.
+- [x]  Add any plotly library.
 - [ ]  To try  with different loss functions to estimate the orientation of the image in https://www.aicrowd.com/challenges/aicrowd-blitz-may-2020/problems/orientme.
 
 ### July 30th 
-- [ ] Find relevant SOA related to Uncertainty Estimation.
-- [ ] Prepare draft proposal.
-- [ ] Trying to train the model and run.
+- [x] Find relevant SOA related to Uncertainty Estimation.
+- [x] Prepare draft proposal.
+- [x] Trying to train the model and run.
