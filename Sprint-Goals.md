@@ -1,5 +1,6 @@
 # Research Goals
-
+* Survey on the different Uncertainty Estimation methodologies for Surface Normal Estimations
+* Comparing the benchmark loss function (von MisesFisher distribution) with the cauchy loss functions
 
 ***
 ## Sprint Goals
@@ -15,5 +16,6 @@
 - [ ] 4b. If single dataset has been used, write all the metrics related to the paper.
 - [ ] 5. Run the toy dataset on collab and test the Deebuls loss function.
 https://www.aicrowd.com/showcase/getting-started-notebook-orientme-challange#make-predictions-on-the-test-set
+- [ ] 6. add neptune logging
 
 
