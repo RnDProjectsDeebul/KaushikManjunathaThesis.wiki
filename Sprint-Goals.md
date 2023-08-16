@@ -7,7 +7,13 @@
 
 - [ ] 1. Write Thesis Proposal 
 - [ ] 2. Register the Thesis 
-- [ ] 3. Understanding the benchmark paper
-- [ ] 4. Do State of Art Analysis  
-- [ ] 5. Do Survey on relevant Datasets and Metrics 
+> 3 . Understanding the benchmark paper, write a blog, Forward snowballing of the benchmark paper.
+- [ ] 3a .Write a blog
+- [ ] 3b .Forward snowballing of the benchmark paper.
+> 4.Do Survey on relevant Datasets and Metrics 
+- [ ] 4a. Create excel sheet + one page summary of all the loss functions, metrics and 
+- [ ] 4b. If single dataset has been used, write all the metrics related to the paper.
+- [ ] 5. Run the toy dataset on collab and test the Deebuls loss function.
+https://www.aicrowd.com/showcase/getting-started-notebook-orientme-challange#make-predictions-on-the-test-set
+
 
