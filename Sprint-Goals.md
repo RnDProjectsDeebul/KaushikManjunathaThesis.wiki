@@ -13,7 +13,7 @@
 - [ ] 3a.Write a blog
 - [ ] 3b.Forward snowballing of the benchmark paper.
 > 4. Do a Survey on relevant Datasets and Metrics 
-- [X] 4a. Create an Excel sheet + one-page summary of all the loss functions, metrics and 
+- [ X ] 4a. Create an Excel sheet + one-page summary of all the loss functions, metrics and 
 - [ ] 4b. If a single dataset has been used, write all the metrics related to the paper.
 - [ ] 5. Run the toy dataset on the collab and test the Deebuls loss function.
 https://www.aicrowd.com/showcase/getting-started-notebook-orientme-challange#make-predictions-on-the-test-set
