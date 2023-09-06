@@ -1,13 +1,19 @@
+### August 30th
+- [x] What is Surface Normal, Find a formula
+- [x] Find about the L2 loss and Gamma loss.
+- [x] Check what is SO3 learning.
+- [x] Check what does Kappa and Alpha does in the Benchmark paper
+
 ### August 10th
 - [x] Search papers related to Surface normal + Uncertainity
 * Which datasets are used? => Value
 * Which loss function is used?
 * Metrics of Evaluation.
-- [ ]  Forward Snoballing (Using Semantic Scholar for the base paper)
+- [x]  Forward Snoballing (Using Semantic Scholar for the base paper)
 * Are they surface estimation?
 * Uncertainity?
 * Has it improved?
-- [x]  Add any plotly library.
+- [ ]  Add any plotly library.
 - [ ]  To try  with different loss functions to estimate the orientation of the image in https://www.aicrowd.com/challenges/aicrowd-blitz-may-2020/problems/orientme.
 
 ### July 30th 
