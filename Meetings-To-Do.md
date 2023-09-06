@@ -1,3 +1,10 @@
+How is the dataset represented?
+What are the three layers and what are the information that it has?
+Can 
+
+Read the last code, model.predict.
+What is the output at the end of the network and how is alpha and kappa have effect and how
+
 ### August 30th
 - [x] What is Surface Normal, Find a formula
 - [x] Find about the L2 loss and Gamma loss.
