@@ -1,9 +1,8 @@
-How is the dataset represented?
-What are the three layers and what are the information that it has?
-
-
-Read the last code, model.predict.
-What is the output at the end of the network and how is alpha and kappa have effect and how
+### September 6th
+- [ ]  How is the dataset represented?
+- [ ]  What are the three layers 3x3and what are the information that it has?
+- [ ]  Read the last code, model.predict and check what happens at the end of the network.
+- [ ]  What is the output at the end of the network and how is alpha and kappa have effect and how are they represented and why?
 
 ### August 30th
 - [x] What is Surface Normal, Find a formula
