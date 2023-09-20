@@ -5,6 +5,10 @@
 
 ***
 ## Sprint Goals
+### October 15th 2023
+
+* [ ] 1. Register the Thesis
+
 ### September 15th 2023
 
 * [x] 1. Write Thesis Proposal 
