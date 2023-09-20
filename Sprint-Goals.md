@@ -8,21 +8,29 @@
 ### October 15th 2023
 
 * [ ] 1. Register the Thesis
+> * [ ] 1.1. Expand the related works, add dataset information, methodology
+* [ ] 2. Toy dataset - S03 learning- generating simulation data
+> * [ ] 2.1 Understand the Paper
+> * [ ] 2.2 Generate Simulation Data
+* [ ] 3. Write the Dataset part of the Thesis Report
 
 ### September 15th 2023
 
 * [x] 1. Write Thesis Proposal 
+> * [x] 1.1 First draft of proposal is ready. Need to get the approval from the supervisors to register.
 * [ ] 2. Register the Thesis
 3. Understanding the benchmark paper, write a blog, Forward snowballing of the benchmark paper
-> * [x] 3 a.Write a blog
-> * [x] 3 b.Forward snowballing of the benchmark paper.
+> * [x] 3.1.Write a blog - a small blog on the benckmark paper is done.
+> * [x] 3.2.Forward snowballing of the benchmark paper. - a excel sheet with all the information about the paper and its metrics along with dataset is done.
 4. Do a Survey on relevant Datasets and Metrics 
-> * [x] 4 a. Create an Excel sheet + one-page summary of all the loss functions, metrics and 
-> * [x] 4 b. If a single dataset has been used, write all the metrics related to the paper.
+> * [x] 4.1. Create an Excel sheet + one-page summary of all the loss functions, metrics - Excel sheet and one page summary of loss functions and metrics is done.
+> * [x] 4.2. If a single dataset has been used, write all the metrics related to the paper - Metrics of the related paper is noted down.
 * [ ] 5. Run the toy dataset on the collab and test the Deebuls loss function.
-https://www.aicrowd.com/showcase/getting-started-notebook-orientme-challange#make-predictions-on-the-test-set
+> * [ ] 5.1.https://www.aicrowd.com/showcase/getting-started-notebook-orientme-challange#make-predictions-on-the-test-set
+- Problem with the challenge - needs premium account, cannot fetch the dataset.
+> * [x] 5.2 SO3 learning -Reading the paper and the generation the simulation data.
 - [ ] 6. add Neptune logging
- Plot wrapped Cauchy and wrapped normal functions in Python and compare with the VMF.
+ Plot wrapped Cauchy and wrapped normal functions in Python and compare with the VMF - Neptune, Weights and Biases has version problems with the current version of the python used.
 
 
 To Do
