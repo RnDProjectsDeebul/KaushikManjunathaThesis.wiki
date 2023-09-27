@@ -8,7 +8,7 @@
 ### October 15th 2023
 
 * [ ] 1. Register the Thesis
-> * [ ] 1.1. Expand the related works, add dataset information, methodology
+> * [ ] 1.1. Expand the related works, add dataset information
 * [ ] 2. Toy dataset - S03 learning- generating simulation data
 > * [ ] 2.1 Understand the Paper, write a blog on it
 > * [ ] 2.2 Generate Simulation Data
