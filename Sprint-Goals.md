@@ -8,12 +8,12 @@
 ### October 15th 2023
 
 * [ ] 1. Register the Thesis
-> * [ ] 1.1. Expand the related works, add dataset information
-* [ ] 2. Toy dataset - S03 learning
-> * [ ] 2.1 Understand the Paper "[Probabilistic Regression of Rotations using Quaternion Averaging and a Deep Multi-Headed Network](https://arxiv.org/abs/1904.03182)", write a blog on it
-> * [ ] 2.2 Generate Simulation Data
-> * [ ] 2.3 Train on the simulated data
-* [ ] 3. Write the Dataset part of the Thesis Report
+> * [X] 1.1. Expand the related works, add dataset information
+* [X] 2. Toy dataset - S03 learning
+> * [X] 2.1 Understand the Paper "[Probabilistic Regression of Rotations using Quaternion Averaging and a Deep Multi-Headed Network](https://arxiv.org/abs/1904.03182)", write a blog on it
+> * [X] 2.2 Generate Simulation Data
+> * [X] 2.3 Train on the simulated data
+* [X] 3. Write the Dataset part of the Thesis Report
 
 ### September 15th 2023
 
