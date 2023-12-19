@@ -8,11 +8,11 @@
 
 ### November 15th 2023
 
-* [ ] 1. Write a blog about UE and the 3 value representation SNE.
+* [x] 1. Write a blog about UE and the 3 value representation SNE.
 * [x] 2. Understanding the architecture, the representation, and the outputs and blogging it. (Conversion from Mu K to 3 values).
-* [ ] 3. Getting the Whole Dataset Trained and Tested on the vonMF.
+* [-] 3. Getting the Whole Dataset Trained and Tested on the vonMF.
 * [ ] 4. Finding a toy dataset is required for the same network with the same output layer and loss functions.
-* [ ] 5. Write the Introduction part of the Thesis report.
+* [x] 5. Write the Introduction part of the Thesis report.
 
 ### October 15th 2023
 
