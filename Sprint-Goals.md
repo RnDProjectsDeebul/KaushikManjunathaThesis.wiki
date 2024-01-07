@@ -6,11 +6,18 @@
 ***
 ## Sprint Goals
 
+### December 15th 2023
+
+* [x] 1. Write the Metrics and the Loss functions used part of the Thesis report.
+* [x] 2. Fixing the training pipeline wrt python3.8 to make it run in neptune logger
+* [x] 3. Add Neptune logging to the whole pipeline by migrating it to python3.8
+* [x] 4. Getting the Dataset Trained and Tested on the vonMF. (Fixed the error in the DDP and now the training and the testing works fine)
+
 ### November 15th 2023
 
 * [x] 1. Write a blog about UE and the 3 value representation SNE.
 * [x] 2. Understanding the architecture, the representation, and the outputs and blogging it. (Conversion from Mu K to 3 values).
-* [-] 3. Getting the Whole Dataset Trained and Tested on the vonMF.
+* [-] 3. Getting the Dataset Trained and Tested on the vonMF. (Partially done due to error in DDP, No Cluster Availability)
 * [ ] 4. Finding a toy dataset is required for the same network with the same output layer and loss functions.
 * [x] 5. Write the Introduction part of the Thesis report.
 
